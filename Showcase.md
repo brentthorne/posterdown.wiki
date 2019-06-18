@@ -1,4 +1,4 @@
-The list bellow shows how {posterdown} has been used to generate wonderful conference posters! To submit your own please upload your poster to a github repo and let me know to include your work on my [twitter](https://twitter.com/brentthorne18) account!
+The list bellow shows how {posterdown} has been used to generate wonderful conference posters :tada: :balloon: :fireworks: To submit your own please upload your poster to a github repo and let me know to include your work on my [twitter](https://twitter.com/brentthorne18) account!
 
 | User Name | Poster Template | Poster Title & Link |
 |-----------|:---------------:|---------------------|
