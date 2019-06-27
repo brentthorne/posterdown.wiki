@@ -27,7 +27,7 @@
 |-------------|:-------------:|-----------|
 | primary_colour | "#008080" | Main colour used for poster design. |
 | secondary_colour | "#0b4545" | Secondary colour use for poster design. |
-| accent_colour | "#cc0000" | A third colour option for adding some "pop" to the poster colour pallette. |
+| accent_colour | "#cc0000" | A third colour option for adding some "pop" to the poster colour palette. |
 
 ## Further Customization
 
