@@ -63,6 +63,7 @@ This poster design has two distinct sections, (1) the **main** section and (2) t
 | body_textcol | "#000000" | Colour of the body text. |
 | title_textsize | "125pt" | Text size for the poster title if title is given. |
 | author_textsize | "1.17em" | Text size for author output (this is only for the option where author has `main: true`). | 
+| author_textcol | *none* | Colour of the author text. Use hex values for easiest use. Will overrule the 'primary' colour if set. | 
 | authorextra_textsize | "35px" | Text size of all author names if they are note listed as `main:true`. |
 | affiliation_textsize | "25px" | Text size of the affiliation output. |
 | affiliation_textcol | '#00000060' | Colour of the affiliation text output. |
